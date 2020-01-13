@@ -1,1 +1,1 @@
-Welcome to the gogios wiki!
+Welcome to the gogios wiki. Here you can find documentation on how to install, use, troubleshoot, and contribute to the gogios project.
