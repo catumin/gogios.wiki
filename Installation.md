@@ -1,16 +1,20 @@
 # Installing gogios
 
-As of version 2.1, only Arch, Debian, and Ubuntu are officially supported via packages. Support for RHEL, OpenSUSE, and other versions of Linux is planned. All Linux versions that I have tried so far work when building from source.
+As of version 2.2, gogios has builds available for Arch, Debian, Ubuntu, RHEL (and CentOS/Fedora), SLES (and OpenSUSE), and FreeBSD. I only upload builds for amd64/x86_64 and arm64, but I can provide builds for other architectures upon request.
 
 ## Via Package Manager
 
-The easiest way to install and update is via packages when available.
+The easiest way to install and update is via packages when available. Sadly I do not have the money to run proper repositories outside of AUR. Maybe one day I will, but for now just do it by downloading the packages from the [releases page](https://github.com/BKasin/gogios/releases).
+
+Pre-built plugins for checking common services can be downloaded [here](https://github.com/BKasin/gogios-plugins/releases).
 
 ### Debian and Ubuntu
 
-I currently do not have the money to run a repository that can added to apt/sources, so you will have to manually install the .deb files from the [releases page](https://github.com/BKasin/gogios/releases). Once downloaded to the server that gogios will be installed on, just install it with:
+The main package can be downloaded from releases. Then install with:
 
 `dpkg -i gogios-$(version).deb`
+
+The same method can be used for the plugins.
 
 ### Arch
 
@@ -18,9 +22,12 @@ gogios is available via Arch's AUR as either gogios or gogios-bin. I recommend u
 
 `yay -S gogios` or `yay -S gogios-bin`
 
-The first package will compile the current master branch from source, while the second will install the most recent recent version. I do my best to keep the master branch as stable as possible between versions, but bugs will be more frequent.
+The first package will compile the current master branch from source, while the second will install the most recent release version. I do my best to keep the master branch as stable as possible between versions, but bugs will be more frequent.
 
-### Source
+### RHEL/CentOS/SLES/OpenSUSE
 
-Installing from source is currently the only way to install on RHEL, SuSe, and other Linux flavors. I am doing my best to remedy this. The process to install from source is:
+The main package can be downloaded from releases. Then install with:
 
+`rpm -ivh gogios-$(version).rpm`
+
+The same method can be used for the plugins.
