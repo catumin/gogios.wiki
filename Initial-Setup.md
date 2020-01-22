@@ -37,4 +37,4 @@ An example of a more realistic check would be something like:
 }
 ```
 
-This would be checking that a website is available and responding with the correct status code.
+This would be checking that a website is available and responding with the correct status code. If your command does not exit in time, the status will be set to Timed Out.
