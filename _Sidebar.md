@@ -5,4 +5,4 @@
 **Notifiers**
 * [[Notifiers]]
 * [[Telegram]]
-* [[Twitlio]]
+* [[Twilio]]
