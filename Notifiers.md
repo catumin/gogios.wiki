@@ -2,7 +2,7 @@
 
 Notifiers are used to send out notifications each time a check changes state. So if a check goes from Success to Failed, Failed to Success, Timed Out to Failed, etc. a message will sent to each configured notifier containing some information about what happened. Here is an example Twilio notification:
 
-![Text message from Twilio example](images/twilion_notif.jpg)
+![Text message from Twilio example](images/twilio_notif.jpg)
 
 ## Configuration
 
