@@ -1,9 +1,9 @@
 # Notifiers
 
-Notifiers are used to send out notifications each time a check changes state. So if a check goes from Success to Failed, Failed to Success, Timed Out to Failed, etc. a message will sent to each configured notifier containing some information about what happened. Here is an example Twilio notification:
+Notifiers are used to send out notifications when a check changes state. For example when a check's status changes from 'Success' to 'Failed' or 'Timed Out' to 'Success', a message will sent to each configured notifier containing information about what happened. The following is an example using the Twilio notifier:
 
 <img src="./images/twilio_notif.jpg" width="300" height="450" />
 
 ## Configuration
 
-Notifiers are configured at the bottom of the gogios config. Each one will have a page in the sidebar, but the most require some sort of API or bot token and a target channel ID or phone number.
+You can configure notifiers in the last section of the gogios config. Each notifier will have a page in the sidebar. Generally, each will require some sort of API or bot token and a target channel ID or phone number.

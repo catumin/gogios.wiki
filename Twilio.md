@@ -1,12 +1,14 @@
-Twilio is a service that allows you to send text messages using a REST API. You can sign up for a free account from there website, which is also where you will make the SID and token that you need. The Twilio config requires an SID, token, and two phone numbers.
+# Twilio
+
+Twilio is a service that allows you to send text messages using a REST API. You can sign up for a free account from their website, which is also where you will receive the SID and token needed. The Twilio config requires an SID, token, and two phone numbers.
 
 The account SID is available on the first page you see upon signing in, as is the auth token (though this part will be hidden by default).
 
-The two phone numbers that you need are the one that will send the message and the one that receives it. To get a Twilio phone number go to[the phone numbers tab in the web console](https://www.twilio.com/console/phone-numbers/incoming). As of when I made my account to test this notifier, you can get a limited use one for free.
+The two phone numbers that you need are the one that will send the message and the one that receives it. To get a Twilio phone number, go to [the "Phone Numbers" tab in the web console](https://www.twilio.com/console/phone-numbers/incoming). As of Feb 1, 2020, you can get a limited use number for free.
 
-The second phone number is yours. Your config should now look something like this (assuming US residency for the phone number format):
+The config should now look something like this (assuming US residency for the phone number format):
 
-```
+```toml
 [[notifiers.twilio]]
   ## Account SID
   sid = "0000000000000000000000000000000000"
